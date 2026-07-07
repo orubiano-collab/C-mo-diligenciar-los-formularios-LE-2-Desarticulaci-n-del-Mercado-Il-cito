@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de Diligenciamiento · LE-2 · Desarticulación del Mercado Ilícito · GESEG</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,800;1,400;1,800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+:root{
+  --bg:#F4F4F4;--surface:#FFFFFF;--card:#FFFFFF;--card2:#F7F8FA;
+  --navy:#002855;--cobalt:#0057A8;--cobalt2:#00468A;
+  --gold:#C8A84B;--gold2:#9C7A2E;
+  --gold-bg:rgba(200,168,75,.13);--gold-brd:rgba(200,168,75,.38);
+  --stl-bg:rgba(0,87,168,.07);--stl-brd:rgba(0,87,168,.22);
+  --teal:#0E9F6E;--teal-bg:rgba(14,159,110,.09);--teal-brd:rgba(14,159,110,.25);
+  --orange:#E07A28;--orange-d:#B85C00;
+  --orange-bg:rgba(224,122,40,.09);--orange-brd:rgba(224,122,40,.30);
+  --accent:#D6534A;--acc2:#C0392B;
+  --acc-bg:rgba(214,83,74,.08);--acc-brd:rgba(214,83,74,.28);
+  --border:rgba(0,40,85,.11);--brd2:rgba(0,40,85,.06);
+  --ink:#1C2B3A;--ink2:#3D5568;--ink3:#5A6878;
+  --r:10px;--r2:16px;--r3:24px;
+  --sh:0 4px 24px rgba(0,40,85,.07);
+  --sh2:0 2px 12px rgba(0,40,85,.05);
+  --font-d:'Fraunces',Georgia,serif;
+  --font-b:'Space Grotesk',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-b);background:var(--bg);color:var(--ink);min-height:100vh;font-size:15px;line-height:1.7}
+
+.stripe{height:3px;background:linear-gradient(90deg,var(--cobalt),var(--gold),var(--teal),var(--accent),var(--cobalt));background-size:400% 100%;animation:sA 6s linear infinite}
+@keyframes sA{0%{background-position:0%}100%{background-position:400%}}
+
+.topbar{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:10px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;position:sticky;top:0;z-index:100}
+.tb-brand{display:flex;align-items:center;gap:14px}
+.tb-name{font-weight:700;color:var(--navy);font-size:.95em;line-height:1.3}
+.tb-name span{display:block;font-weight:400;font-size:.78em;color:var(--ink2)}
+.pill{font-size:.72em;padding:3px 11px;border-radius:20px;font-weight:600;white-space:nowrap}
+.pill-stl{background:var(--stl-bg);border:1px solid var(--stl-brd);color:var(--cobalt)}
+.pill-gold{background:var(--gold-bg);border:1px solid var(--gold-brd);color:var(--gold2)}
+.pill-teal{background:var(--teal-bg);border:1px solid var(--teal-brd);color:var(--teal)}
+.pill-acc{background:var(--acc-bg);border:1px solid var(--acc-brd);color:var(--accent)}
+.pill-orange{background:var(--orange-bg);border:1px solid var(--orange-brd);color:var(--orange-d)}
+.pill-navy{background:rgba(0,40,85,.08);border:1px solid rgba(0,40,85,.22);color:var(--navy)}
+
+.hero{position:relative;background:var(--navy);padding:48px 24px 44px;overflow:hidden;text-align:center;color:#fff}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:32px 32px}
+.hero-glow{position:absolute;width:420px;height:420px;border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%);filter:blur(90px);opacity:.35;pointer-events:none}
+.hero-inner{position:relative;max-width:780px;margin:0 auto}
+.hero h1{font-family:var(--font-d);font-size:clamp(1.4em,3.5vw,2em);font-weight:800;margin-bottom:.3em;line-height:1.25}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{font-size:.9em;opacity:.82;max-width:620px;margin:0 auto;line-height:1.7}
+.doc-badge{display:inline-block;font-size:.72em;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:3px 14px;border-radius:20px;margin-bottom:14px;font-weight:500}
+.hero-meta{display:flex;justify-content:center;gap:28px;margin-top:20px;flex-wrap:wrap}
+.hm-item{text-align:center}.hm-val{font-family:var(--font-d);font-size:1.8em;font-weight:800;color:var(--gold)}.hm-val em{font-size:.55em;opacity:.7}
+.hm-lbl{font-size:.72em;opacity:.65;margin-top:2px}.hm-sep{width:1px;background:rgba(255,255,255,.15);align-self:stretch}
+
+.wrap{max-width:920px;margin:0 auto;padding:24px 16px 60px}
+.sec-title{font-family:var(--font-d);font-size:1.35em;font-weight:700;color:var(--navy);margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
+
+/* Step cards */
+.step-card{background:var(--card);border-radius:var(--r2);border:1px solid var(--border);box-shadow:var(--sh);margin-bottom:24px;overflow:hidden}
+.step-head{padding:16px 20px;display:flex;align-items:center;gap:14px;cursor:pointer;user-select:none}
+.step-num{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:800;font-size:1.1em;color:#fff;flex-shrink:0}
+.step-title{font-weight:700;font-size:.95em;color:var(--ink);line-height:1.3}
+.step-title small{display:block;font-size:.82em;font-weight:400;color:var(--ink3)}
+.step-body{padding:4px 20px 20px;border-top:1px solid var(--brd2)}
+
+/* Campo items */
+.campo-item{background:var(--card2);border-radius:var(--r);padding:14px 16px;margin-bottom:10px;border-left:3px solid var(--cobalt)}
+.campo-head{display:flex;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap}
+.campo-ico{font-size:1.1em}
+.campo-lbl{font-weight:700;font-size:.88em;color:var(--navy)}
+.campo-req{font-size:.68em;padding:1px 8px;border-radius:10px;background:var(--acc-bg);border:1px solid var(--acc-brd);color:var(--accent);font-weight:600}
+.campo-opt{font-size:.68em;padding:1px 8px;border-radius:10px;background:var(--stl-bg);border:1px solid var(--stl-brd);color:var(--cobalt);font-weight:600}
+.campo-body{font-size:.85em;color:var(--ink2);line-height:1.65}
+.campo-tip{display:flex;gap:6px;margin-top:8px;padding:8px 12px;background:var(--gold-bg);border:1px solid var(--gold-brd);border-radius:8px;font-size:.92em;color:var(--gold2)}
+.campo-tip span:first-child{flex-shrink:0}
+
+/* Info boxes */
+.ib{padding:14px 18px;border-radius:var(--r);margin-bottom:16px;font-size:.88em;line-height:1.65;display:flex;gap:10px;align-items:flex-start}
+.ib .ii{font-size:1.2em;flex-shrink:0;margin-top:1px}
+.steel{background:var(--stl-bg);border:1px solid var(--stl-brd);color:var(--cobalt2)}
+.gold{background:var(--gold-bg);border:1px solid var(--gold-brd);color:var(--gold2)}
+.tealb{background:var(--teal-bg);border:1px solid var(--teal-brd);color:#0a7d56}
+.redb{background:var(--acc-bg);border:1px solid var(--acc-brd);color:var(--acc2)}
+.orangeb{background:var(--orange-bg);border:1px solid var(--orange-brd);color:var(--orange-d)}
+
+/* Semáforo demo */
+.sem-demo{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.sd-item{border-radius:var(--r);padding:12px;text-align:center}
+.sd-item h4{font-size:.82em;margin-bottom:4px}
+.sd-item p{font-size:.78em;line-height:1.5;opacity:.85}
+.sd-verde{background:rgba(14,159,110,.1);border:1px solid rgba(14,159,110,.3);color:#0a7d56}
+.sd-amarillo{background:rgba(200,168,75,.1);border:1px solid rgba(200,168,75,.3);color:#9C7A2E}
+.sd-rojo{background:rgba(214,83,74,.1);border:1px solid rgba(214,83,74,.3);color:#C0392B}
+
+/* Error cards */
+.error-card{background:var(--acc-bg);border:1px solid var(--acc-brd);border-radius:var(--r);padding:14px 16px;margin-bottom:10px}
+.error-card h4{font-size:.85em;color:var(--accent);margin-bottom:4px;display:flex;align-items:center;gap:6px}
+.error-card p{font-size:.82em;color:var(--acc2);line-height:1.6}
+
+/* Checklist */
+.check-list{list-style:none;margin:10px 0}
+.check-list li{padding:6px 0;font-size:.88em;color:var(--ink2);display:flex;gap:8px;align-items:baseline}
+.check-list li::before{content:'☐';font-size:1em;color:var(--cobalt);flex-shrink:0}
+
+.footer{background:var(--navy);color:rgba(255,255,255,.6);text-align:center;padding:20px;font-size:.75em;line-height:1.7}
+.footer b{color:rgba(255,255,255,.85)}
+.btn-print{position:fixed;bottom:20px;right:20px;background:var(--navy);color:#fff;border:none;padding:10px 20px;border-radius:var(--r);cursor:pointer;font-family:var(--font-b);font-weight:600;font-size:.85em;box-shadow:var(--sh);z-index:200;display:flex;align-items:center;gap:6px;transition:transform .15s}
+.btn-print:hover{transform:translateY(-2px)}
+@media(max-width:600px){.sem-demo{grid-template-columns:1fr}}
+@media print{.btn-print,.topbar,.stripe{display:none!important}.hero{padding:24px!important}.wrap{padding:12px!important}.step-card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="stripe"></div>
+
+<div class="topbar">
+  <div class="tb-brand">
+    <div style="background:#fff;border-radius:7px;padding:6px 14px;display:flex;align-items:center;box-shadow:0 1px 6px rgba(0,0,0,.12);">
+  <div style="display:flex;flex-direction:column;align-items:center;line-height:1.2;">
+    <span style="font-weight:800;font-size:1.2em;color:#002855;letter-spacing:.05em;">GESEG</span>
+    <span style="font-size:.55em;font-weight:600;color:#0057A8;letter-spacing:.03em;">Gestión de la Seguridad S.A.S.</span>
+  </div>
+</div>
+    <div style="width:1px;height:28px;background:rgba(0,40,85,.14);flex-shrink:0;"></div>
+    <div class="tb-name">OSCC — Barranquilla 2026<span>Guía de Diligenciamiento · LE-2 · Hurto de Vehículos</span></div>
+  </div>
+  <div style="display:flex;gap:7px;flex-wrap:wrap;">
+    <span class="pill pill-gold">LE-2</span>
+    <span class="pill pill-teal">Guía de Diligenciamiento</span>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow" style="background:rgba(200,168,75,.35)"></div>
+  <div class="hero-inner">
+    <div class="doc-badge">Guía de Diligenciamiento · Documento Operativo de Campo</div>
+    <h1>Cómo diligenciar los formularios<br><em>LE-2: Desarticulación del Mercado Ilícito</em></h1>
+    <p>Guía para los cuatro formularios PTS de la línea de mercado ilícito: el censo de autopartes (PTS-04), el régimen de trazabilidad (PTS-05), el portafolio de receptación y lavado (PTS-06) y el control digital (PTS-07). La georreferenciación puntual de cada establecimiento censado es la columna vertebral de toda la línea.</p>
+    <div class="hero-meta">
+      <div class="hm-item"><div class="hm-val">4</div><div class="hm-lbl">Formularios PTS</div></div>
+      <div class="hm-sep"></div>
+      <div class="hm-item"><div class="hm-val">7</div><div class="hm-lbl">Secciones de la guía</div></div>
+      <div class="hm-sep"></div>
+      <div class="hm-item"><div class="hm-val">7</div><div class="hm-lbl">Secciones por formulario</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="ib gold" style="margin-bottom:20px"><span class="ii">📖</span><p><strong>Antes de iniciar:</strong> tenga a mano el formulario HTML correspondiente (PTS-04, PTS-05, PTS-06, PTS-07), la última acta de la Mesa de Inteligencia, acceso al SUIHV y su dispositivo con GPS activo para las coordenadas de campo. Cada campo marcado como <span class="campo-req" style="font-size:.7em">Obligatorio</span> debe completarse en cada ciclo de reporte.</p></div>
+
+  <div class="sec-title">Paso a paso por cada formulario PTS</div>
+
+  
+    <div class="step-card">
+      <div class="step-head" style="border-bottom:1px solid var(--brd2)">
+        <div class="step-num" style="background:#C8A84B">1</div>
+        <div class="step-title">PTS-04 — Censo y caracterización del mercado de partes<small>Campos del formulario y criterios de diligenciamiento</small></div>
+      </div>
+      <div class="step-body">
+        <p style="font-size:.88em;color:var(--ink2);margin-bottom:14px">Siga estos lineamientos para cada campo del formulario <strong>PTS-04</strong>. Los campos marcados como <span class="campo-req" style="font-size:.72em">Obligatorio</span> deben diligenciarse en cada ciclo de reporte.</p>
+        <div class="campo-item">
+      <div class="campo-head"><div class="campo-ico">📍</div><span class="campo-lbl">Localidad(es) y Polígono(s)</span><span class="campo-req">Obligatorio</span></div>
+      <div class="campo-body">Registre las zonas priorizadas para el barrido censal. La priorización la define PRY-03 (célula analítica). Cada establecimiento censado debe tener su propia coordenada en la base censal del SUIHV.<div class="campo-tip"><span>💡</span><span>El censo NO es aleatorio: se priorizan zonas donde la inteligencia identifica concentración de comercio informal de partes. Verifique la última resolución de la célula analítica.</span></div></div>
+    </div>
+<div class="campo-item">
+      <div class="campo-head"><div class="campo-ico">🌐</div><span class="campo-lbl">Coordenadas de cada establecimiento</span><span class="campo-req">Obligatorio</span></div>
+      <div class="campo-body">Cada establecimiento censado debe georreferenciarse individualmente (lat, lon). En este formulario PTS registre el centroide del polígono censal; la base puntual está en el SUIHV.<div class="campo-tip"><span>💡</span><span>Use GPS del celular en campo. Aplicaciones como Google Maps o Maps.me permiten obtener coordenadas precisas en segundos.</span></div></div>
+    </div>
+<div class="campo-item">
+      <div class="campo-head"><div class="campo-ico">📊</div><span class="campo-lbl">Avance del censo (100 % zonas priorizadas)</span><span class="campo-req">Obligatorio</span></div>
+      <div class="campo-body">Registre el porcentaje de avance del censo sobre las zonas priorizadas. La meta es 100 % a 2027.<div class="campo-tip"><span>💡</span><span>Zonas priorizadas ≠ todo el distrito. Es el 100 % del área que la célula definió como prioritaria, no la cobertura geográfica total.</span></div></div>
+    </div>
+        <div style="margin-top:18px">
+          <div style="font-weight:700;font-size:.88em;color:var(--accent);margin-bottom:8px;display:flex;align-items:center;gap:6px">🚫 Errores Frecuentes a Evitar</div>
+          <div class="error-card"><h4>⚠️ No georreferenciar establecimientos individualmente</h4><p>El censo pierde su valor estratégico si los establecimientos no están georreferenciados. Sin coordenadas, PRY-06 (portafolio de receptación) no puede usar el censo como insumo probatorio.</p></div>
+<div class="error-card"><h4>⚠️ Censar sin ficha estandarizada</h4><p>Cada establecimiento debe registrarse con la ficha censal aprobada por la OSCC, no con notas libres o formatos ad hoc.</p></div>
+
+        </div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-head" style="border-bottom:1px solid var(--brd2)">
+        <div class="step-num" style="background:#C8A84B">2</div>
+        <div class="step-title">PTS-05 — Régimen de trazabilidad y control<small>Campos del formulario y criterios de diligenciamiento</small></div>
+      </div>
+      <div class="step-body">
+        <p style="font-size:.88em;color:var(--ink2);margin-bottom:14px">Siga estos lineamientos para cada campo del formulario <strong>PTS-05</strong>. Los campos marcados como <span class="campo-req" style="font-size:.72em">Obligatorio</span> deben diligenciarse en cada ciclo de reporte.</p>
+        <div class="campo-item">
+      <div class="campo-head"><div class="campo-ico">📍</div><span class="campo-lbl">Establecimientos con trazabilidad verificada</span><span class="campo-req">Obligatorio</span></div>
+      <div class="campo-body">Registre el número y porcentaje de establecimientos del censo (PTS-04) que tienen el régimen de trazabilidad implementado y verificado. La meta es ≥ 70 % a 2029.<div class="campo-tip"><span>💡</span><span>El tablero de cumplimiento por establecimiento debe estar georreferenciado: cada punto en el mapa debe mostrar verde (cumple), amarillo (en proceso) o rojo (no cumple).</span></div></div>
+    </div>
+<div class="campo-item">
+      <div class="campo-head"><div class="campo-ico">📐</div><span class="campo-lbl">Instrumento jurídico</span><span class="campo-req">Obligatorio</span></div>
+      <div class="campo-body">Indique si el instrumento jurídico del régimen ha sido expedido. Registre el número del acto administrativo y la fecha de expedición.<div class="campo-tip"><span>💡</span><span>Sin instrumento jurídico expedido, las visitas de IVC no tienen fundamento normativo. Este campo debe estar diligenciado antes de pasar el estado a «En Ejecución».</span></div></div>
+    </div>
+        <div style="margin-top:18px">
+          <div style="font-weight:700;font-size:.88em;color:var(--accent);margin-bottom:8px;display:flex;align-items:center;gap:6px">🚫 Errores Frecuentes a Evitar</div>
+          <div class="error-card"><h4>⚠️ Reportar cumplimiento sin verificación de campo</h4><p>Un pacto firmado NO es cumplimiento verificado. La verificación requiere visita de campo con acta y cargue al tablero de cumplimiento.</p></div>
+
+        </div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-head" style="border-bottom:1px solid var(--brd2)">
+        <div class="step-num" style="background:#C8A84B">3</div>
+        <div class="step-title">PTS-06 — Portafolio de receptación, falsedad y lavado<small>Campos del formulario y criterios de diligenciamiento</small></div>
+      </div>
+      <div class="step-body">
+        <p style="font-size:.88em;color:var(--ink2);margin-bottom:14px">Siga estos lineamientos para cada campo del formulario <strong>PTS-06</strong>. Los campos marcados como <span class="campo-req" style="font-size:.72em">Obligatorio</span> deben diligenciarse en cada ciclo de reporte.</p>
+        <div class="campo-item">
+      <div class="campo-head"><div class="campo-ico">📍</div><span class="campo-lbl">Georreferenciación de nodos objetivo</span><span class="campo-req">Obligatorio</span></div>
+      <div class="campo-body">Registre las coordenadas de los establecimientos identificados como nodos de receptación. <strong>INFORMACIÓN RESERVADA:</strong> este campo es de uso judicial exclusivo.<div class="campo-tip"><span>💡</span><span>Las coordenadas de los nodos vienen de PRY-04 (censo). No genere coordenadas propias; use las del censo verificado.</span></div></div>
+    </div>
+<div class="campo-item">
+      <div class="campo-head"><div class="campo-ico">📊</div><span class="campo-lbl">Casos con imputación</span><span class="campo-req">Obligatorio</span></div>
+      <div class="campo-body">Registre el número acumulado de casos del portafolio que han llegado a imputación. La tendencia debe ser creciente anual.<div class="campo-tip"><span>💡</span><span>La imputación es un hito procesal preciso (Art. 287 CPP). No confunda imputación con captura ni con indagación preliminar.</span></div></div>
+    </div>
+        <div style="margin-top:18px">
+          <div style="font-weight:700;font-size:.88em;color:var(--accent);margin-bottom:8px;display:flex;align-items:center;gap:6px">🚫 Errores Frecuentes a Evitar</div>
+          <div class="error-card"><h4>⚠️ Incluir casos sin relación con el fenómeno de hurto de vehículos</h4><p>El portafolio es específico del hurto de vehículos. Casos de receptación general que no estén vinculados a autopartes/moto-partes no pertenecen a este PTS.</p></div>
+
+        </div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-head" style="border-bottom:1px solid var(--brd2)">
+        <div class="step-num" style="background:#C8A84B">4</div>
+        <div class="step-title">PTS-07 — Control de la comercialización digital<small>Campos del formulario y criterios de diligenciamiento</small></div>
+      </div>
+      <div class="step-body">
+        <p style="font-size:.88em;color:var(--ink2);margin-bottom:14px">Siga estos lineamientos para cada campo del formulario <strong>PTS-07</strong>. Los campos marcados como <span class="campo-req" style="font-size:.72em">Obligatorio</span> deben diligenciarse en cada ciclo de reporte.</p>
+        <div class="campo-item">
+      <div class="campo-head"><div class="campo-ico">📍</div><span class="campo-lbl">Geolocalización de publicaciones digitales</span><span class="campo-opt">Opcional</span></div>
+      <div class="campo-body">Si las publicaciones monitoreadas pueden geolocalizarse (dirección de venta, fotos con metadatos, triangulación), registre las coordenadas de los puntos de venta identificados.<div class="campo-tip"><span>💡</span><span>No todas las publicaciones digitales son geolocalizables. Solo registre coordenadas cuando haya evidencia verificable de la ubicación.</span></div></div>
+    </div>
+<div class="campo-item">
+      <div class="campo-head"><div class="campo-ico">📊</div><span class="campo-lbl">Publicaciones gestionadas y casos remitidos</span><span class="campo-req">Obligatorio</span></div>
+      <div class="campo-body">Registre el número de publicaciones detectadas, las gestionadas (retiro o reporte) y las remitidas a PRY-06 para investigación. El protocolo con plataformas debe estar suscrito para iniciar este conteo.<div class="campo-tip"><span>💡</span><span>Gestionada = publicación retirada por la plataforma o reportada a Fiscalía. Publicación detectada sin gestión no se cuenta en este indicador.</span></div></div>
+    </div>
+        <div style="margin-top:18px">
+          <div style="font-weight:700;font-size:.88em;color:var(--accent);margin-bottom:8px;display:flex;align-items:center;gap:6px">🚫 Errores Frecuentes a Evitar</div>
+          <div class="error-card"><h4>⚠️ Monitorear sin protocolo suscrito</h4><p>El monitoreo digital debe tener base en el protocolo de cooperación con plataformas (OP-07.1). Sin protocolo, las solicitudes de retiro no tienen canal institucional y las plataformas no están obligadas a responder.</p></div>
+
+        </div>
+      </div>
+    </div>
+
+  <div class="sec-title">Protocolo transversal</div>
+
+  
+    <div class="step-card">
+      <div class="step-head" style="border-bottom:1px solid var(--brd2)">
+        <div class="step-num" style="background:#C8A84B">5</div>
+        <div class="step-title">📍 Guía de Georreferenciación<small>Protocolo estándar para todos los PTS de LE-2</small></div>
+      </div>
+      <div class="step-body">
+        <p style="font-size:.88em;color:var(--ink2);margin-bottom:14px">La georreferenciación es el dato central de cada ficha PTS. Siga este protocolo para garantizar calidad y consistencia.</p>
+        <div class="campo-item">
+      <div class="campo-head"><div class="campo-ico">📱</div><span class="campo-lbl">Cómo obtener coordenadas en campo</span><span class="campo-req">Obligatorio</span></div>
+      <div class="campo-body"><strong>Opción 1 — Google Maps:</strong> abra Google Maps en su celular, mantenga presionado el punto deseado, copie las coordenadas que aparecen (formato decimal). <strong>Opción 2 — GPS del dispositivo:</strong> use cualquier app de coordenadas (GPS Status, Compass). <strong>Opción 3 — Leaflet del SUIHV:</strong> abra la hoja de Leaflet del sistema y ubique el punto; las coordenadas aparecen al hacer clic.<div class="campo-tip"><span>💡</span><span>El formato estándar es <strong>decimal</strong> (Ej: 10.9685, -74.7813). NO use formato de grados/minutos/segundos.</span></div></div>
+    </div>
+        <div class="campo-item">
+      <div class="campo-head"><div class="campo-ico">🗺️</div><span class="campo-lbl">Cuándo actualizar las coordenadas</span><span class="campo-req">Obligatorio</span></div>
+      <div class="campo-body"><strong>PTS de focalización semanal</strong> (PTS-10): actualice las coordenadas cada semana según el acta de la Mesa de Inteligencia. <strong>PTS de infraestructura</strong> (PTS-14, PTS-15): las coordenadas cambian solo cuando se instala o se da de baja un activo. <strong>PTS de censo</strong> (PTS-04): las coordenadas son puntuales y permanentes una vez censado el establecimiento.<div class="campo-tip"><span>💡</span><span>Si no está seguro de si el centroide cambió, verifique contra el mapa del SUIHV antes de copiar el dato anterior.</span></div></div>
+    </div>
+        <div class="campo-item">
+      <div class="campo-head"><div class="campo-ico">✅</div><span class="campo-lbl">Verificación de calidad de coordenadas</span><span class="campo-req">Obligatorio</span></div>
+      <div class="campo-body">Antes de guardar, verifique que: (1) la latitud está entre <strong>10.90 y 11.05</strong> (rango de Barranquilla y área metropolitana); (2) la longitud está entre <strong>-74.70 y -74.90</strong>; (3) el punto cae dentro del polígono correcto al visualizarlo en un mapa.<div class="campo-tip"><span>💡</span><span>Coordenadas fuera de estos rangos probablemente tienen un error de digitación. Una latitud de 1.09 en lugar de 10.9 ubica el punto en la Amazonía.</span></div></div>
+    </div>
+      </div>
+    </div>
+  
+    <div class="step-card">
+      <div class="step-head" style="border-bottom:1px solid var(--brd2)">
+        <div class="step-num" style="background:#C8A84B">6</div>
+        <div class="step-title">🚦 Criterios del Semáforo y Estado<small>Cómo asignar correctamente el estado y el semáforo</small></div>
+      </div>
+      <div class="step-body">
+        <p style="font-size:.88em;color:var(--ink2);margin-bottom:14px">El estado y el semáforo son campos independientes. El <strong>estado</strong> describe la fase del proyecto; el <strong>semáforo</strong> evalúa su desempeño contra las metas.</p>
+
+        <div style="font-weight:700;font-size:.88em;color:var(--navy);margin:14px 0 8px">Estado del proyecto</div>
+        <div class="ib steel"><span class="ii">📋</span><p><strong>No Iniciado:</strong> el proyecto aún no ha comenzado actividades. Los campos de georreferenciación e indicadores pueden estar vacíos.<br><strong>En Diseño:</strong> se están formulando los instrumentos, protocolos y planes. Ya hay un responsable asignado y un cronograma.<br><strong>En Ejecución:</strong> las operaciones están activas en territorio. Los indicadores deben tener datos reales, no estimaciones.<br><strong>Consolidado:</strong> el proyecto alcanzó sus metas y opera de forma sostenida sin depender de impulso externo.</p></div>
+
+        <div style="font-weight:700;font-size:.88em;color:var(--navy);margin:14px 0 8px">Semáforo de desempeño</div>
+        <div class="sem-demo">
+          <div class="sd-item sd-verde"><h4>🟢 Verde</h4><p>En la senda de meta o por debajo. Sin alertas activas. Indicadores en cumplimiento.</p></div>
+          <div class="sd-item sd-amarillo"><h4>🟡 Amarillo</h4><p>Desviación leve (hasta +10 % sobre la senda). Requiere seguimiento reforzado. Sin intervención urgente.</p></div>
+          <div class="sd-item sd-rojo"><h4>🔴 Rojo</h4><p>Desviación mayor al 10 % por dos periodos seguidos, o evento crítico. Activa revisión del CEE y plan de contingencia.</p></div>
+        </div>
+
+        <div class="error-card"><h4>⚠️ Error crítico: asignar semáforo verde a un proyecto sin datos</h4><p>Un proyecto «En Diseño» no tiene indicadores medidos aún. El semáforo correcto es <strong>sin asignar</strong> o «en diseño», no verde. Verde implica que los indicadores están en la senda, lo cual requiere medición real.</p></div>
+      </div>
+    </div>
+  
+    <div class="step-card">
+      <div class="step-head" style="border-bottom:1px solid var(--brd2)">
+        <div class="step-num" style="background:#C8A84B">7</div>
+        <div class="step-title">✅ Lista de Verificación antes de Entregar<small>Confirme cada punto antes de cerrar el ciclo de reporte</small></div>
+      </div>
+      <div class="step-body">
+        <ul class="check-list">
+          <li>Todos los campos de <strong>georreferenciación</strong> tienen coordenadas válidas (lat entre 10.90–11.05, lon entre -74.70–-74.90).</li>
+          <li>Los <strong>polígonos reportados</strong> coinciden con la última acta de focalización de la Mesa de Inteligencia.</li>
+          <li>Los <strong>indicadores</strong> tienen datos reales del periodo, no estimaciones ni datos copiados del periodo anterior.</li>
+          <li>El <strong>estado</strong> del proyecto refleja la fase actual (No Iniciado / En Diseño / En Ejecución / Consolidado).</li>
+          <li>El <strong>semáforo</strong> se asignó con base en los criterios del Tablero de Control (Capítulo X del Plan Operacional).</li>
+          <li>La <strong>fecha de última actualización</strong> refleja la fecha de HOY, no la del periodo anterior.</li>
+          <li>Las <strong>observaciones</strong> registran novedades relevantes: alertas, bloqueos, señales de desplazamiento, cambios de focalización.</li>
+          <li>El <strong>responsable del registro</strong> está identificado con nombre y cargo.</li>
+          <li>La ficha mantiene <strong>trazabilidad</strong> hacia los códigos del diagnóstico (HC, HP, R, INS) indicados en cada PTS.</li>
+          <li>No hay campos obligatorios (<span class="campo-req" style="font-size:.68em">Obligatorio</span>) en blanco.</li>
+        </ul>
+      </div>
+    </div>
+
+</div>
+
+<div class="footer">
+  <div><b>OSCC Barranquilla 2026</b> · Guía de Diligenciamiento · LE-2 · Desarticulación del Mercado Ilícito · USO RESERVADO</div>
+  <div>VIRTUS GLOBAL · Consultoría Fase 2 · Estrategia Integral Hurto de Vehículos 2026–2029 · Versión 1.0</div>
+</div>
+
+<button class="btn-print" onclick="window.print()">🖨️ Imprimir</button>
+
+</body>
+</html>
